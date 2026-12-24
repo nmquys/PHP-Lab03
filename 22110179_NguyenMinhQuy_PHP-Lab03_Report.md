@@ -2,8 +2,7 @@
 
 **Sinh viên:** Nguyễn Minh Quý  
 **MSSV:** 22110179  
-**Lớp:** [Bổ sung lớp]  
-**GitHub:** [Dán URL repository sau khi publish]  
+**GitHub:** https://github.com/nmquys/PHP-Lab03  
 **Ngày lập báo cáo:** 25/12/2026
 
 > **Trạng thái minh chứng:** Nội dung kỹ thuật dưới đây được đối chiếu với source trong workspace. Các ảnh chạy ứng dụng, ảnh phpMyAdmin, cookie, GitHub và commit phải được chụp từ môi trường thực tế; vị trí cần chèn được đánh dấu `[CHÈN ẢNH ...]`. Không coi các ô này là kết quả kiểm thử đã xác nhận.
