@@ -7,6 +7,27 @@
 
 > **Trạng thái minh chứng:** Nội dung kỹ thuật dưới đây được đối chiếu với source trong workspace. Các ảnh chạy ứng dụng, ảnh phpMyAdmin, cookie, GitHub và commit phải được chụp từ môi trường thực tế; vị trí cần chèn được đánh dấu `[CHÈN ẢNH ...]`. Không coi các ô này là kết quả kiểm thử đã xác nhận.
 
+### Danh mục URL evidence trên GitHub
+
+Các link sau mở trực tiếp source tương ứng để đối chiếu code. Đây là **evidence mã nguồn**, không thay thế screenshot chạy ứng dụng hoặc test browser.
+
+| Evidence | Source trên GitHub |
+|---|---|
+| Repository và lịch sử commit | [PHP-Lab03](https://github.com/nmquys/PHP-Lab03) · [commit history](https://github.com/nmquys/PHP-Lab03/commits/master/) |
+| E01 — schema/database | [FoundIt schema](https://github.com/nmquys/PHP-Lab03/blob/master/foundit/database/schema.sql) · [MiniShop schema](https://github.com/nmquys/PHP-Lab03/blob/master/minishop/database/schema.sql) |
+| E02 — PDO | [foundit/lib/db.php](https://github.com/nmquys/PHP-Lab03/blob/master/foundit/lib/db.php) |
+| E03 — listing/search/paging | [foundit/index.php](https://github.com/nmquys/PHP-Lab03/blob/master/foundit/index.php) |
+| E04 — register/password hash | [foundit/register.php](https://github.com/nmquys/PHP-Lab03/blob/master/foundit/register.php) |
+| E05 — login/session/logout | [foundit/login.php](https://github.com/nmquys/PHP-Lab03/blob/master/foundit/login.php) · [foundit/logout.php](https://github.com/nmquys/PHP-Lab03/blob/master/foundit/logout.php) |
+| E06/E09 — role, ownership, 403 | [foundit/lib/auth.php](https://github.com/nmquys/PHP-Lab03/blob/master/foundit/lib/auth.php) · [foundit/item_edit.php](https://github.com/nmquys/PHP-Lab03/blob/master/foundit/item_edit.php) |
+| E07 — create/owner/validation | [foundit/item_create.php](https://github.com/nmquys/PHP-Lab03/blob/master/foundit/item_create.php) |
+| E08 — upload checks | [foundit/lib/upload.php](https://github.com/nmquys/PHP-Lab03/blob/master/foundit/lib/upload.php) |
+| CRUD/status/delete | [item edit](https://github.com/nmquys/PHP-Lab03/blob/master/foundit/item_edit.php) · [status](https://github.com/nmquys/PHP-Lab03/blob/master/foundit/item_status.php) · [delete](https://github.com/nmquys/PHP-Lab03/blob/master/foundit/item_delete.php) |
+| E10 — test matrix | Bảng test matrix trong report này; Actual/Result vẫn chờ chạy và chụp trên localhost. |
+| E11 — PDF report/repository | [PDF report](https://github.com/nmquys/PHP-Lab03/blob/master/22110179_NguyenMinhQuy_PHP-Lab03.pdf) · [README](https://github.com/nmquys/PHP-Lab03/blob/master/README.md) |
+
+**Giới hạn chụp ảnh trong phiên này:** môi trường hiện tại không có PHP CLI và không có server localhost đang chạy. Vì vậy không thể tạo ảnh thật cho phpMyAdmin, browser output, cookie/session, upload failure hay các ca 403; các mục đó vẫn cần screenshot từ máy chạy XAMPP của sinh viên.
+
 ## 1. MiniShop — thực hiện lại Instruction
 
 MiniShop là ứng dụng tham khảo CRUD sản phẩm sử dụng PDO, prepared statements, xác thực tài khoản, phân quyền admin và upload ảnh. Cấu trúc chính gồm `database/` (schema), `lib/` (PDO, auth, hàm dùng chung, upload), `partials/` (giao diện dùng lại), các endpoint PHP và `uploads/`.
